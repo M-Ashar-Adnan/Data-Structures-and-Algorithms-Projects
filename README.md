@@ -24,7 +24,7 @@ A performance analysis tool comparing the efficiency of linear and logarithmic s
 * **Core Concepts:** Binary Search, Linear Search, Arrays, Time Complexity ($O(n)$ vs $O(\log n)$).
 * **Technical Highlight:** Measures real-time execution speeds in nanoseconds to practically demonstrate why Binary Search is exponentially faster than Linear Search on massive, sorted datasets.
 
-## echnology Stack
+## Technology Stack
 * **Language:** Java
 * **Concepts:** Advanced Data Structures, Algorithm Design, File I/O, Bitwise Operations, Graph Traversal.
 * **Tools:** Git, GitHub, IntelliJ IDEA / Eclipse.
